@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @s0lder
 - 🌱 I’m currently learning cybersecurity
 - 💞️ I’m looking to collaborate on open source projects
-- 📫 How to reach me threeroentgen@protonmail.com
+- 📫 How to reach me seelenfeuer.dev@mailbox.org
 - 😄 Pronouns: he/him
