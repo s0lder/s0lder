@@ -1,2 +1,2 @@
-- currently learning cybersecurity
+- currently learning systems programming in C and x86 ASM
 - seelenfeuer.dev@mailbox.org
